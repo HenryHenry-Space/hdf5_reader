@@ -1,0 +1,12 @@
+# Core dependencies for HDF5 Reader
+PyQt5>=5.12.0
+h5py>=3.0.0
+numpy>=1.19.0
+
+# Optional development dependencies
+# Uncomment the following lines for development:
+# pytest>=6.0
+# black
+# flake8
+# build
+# twine

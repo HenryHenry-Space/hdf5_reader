@@ -1,0 +1,7 @@
+[console_scripts]
+hdf5-reader = hdf5_reading:main
+hdf5-viewer = hdf5_reading:main
+
+[gui_scripts]
+hdf5-reader-gui = hdf5_reading:main
+

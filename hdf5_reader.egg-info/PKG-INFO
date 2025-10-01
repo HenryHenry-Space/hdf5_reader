@@ -1,0 +1,37 @@
+Metadata-Version: 2.1
+Name: hdf5-reader
+Version: 1.0.0
+Summary: HDF5 Viewer with expandable tree and dataset preview
+Home-page: https://github.com/your-username/hdf5-reader
+Author: Henry
+License: UNKNOWN
+Project-URL: Bug Reports, https://github.com/your-username/hdf5-reader/issues
+Project-URL: Source, https://github.com/your-username/hdf5-reader
+Keywords: hdf5 viewer data science numpy h5py
+Platform: UNKNOWN
+Classifier: Development Status :: 4 - Beta
+Classifier: Intended Audience :: Science/Research
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Operating System :: OS Independent
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.7
+Classifier: Programming Language :: Python :: 3.8
+Classifier: Programming Language :: Python :: 3.9
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3.11
+Classifier: Topic :: Scientific/Engineering
+Classifier: Topic :: Software Development :: Libraries :: Python Modules
+Requires-Python: >=3.7
+Description-Content-Type: text/plain
+Provides-Extra: dev
+License-File: LICENSE
+
+
+    HDF5 Viewer with expandable tree and dataset preview
+    - Left: expandable tree of groups/datasets (click to load)
+    - Right top: dataset preview (2D table; slicers for >2D; paging for large arrays)
+    - Right bottom: metadata (shape, dtype) and attributes table
+    
+    Features drag & drop support for .h5/.hdf5 files.
+    
+

@@ -1,0 +1,10 @@
+include README.md
+include LICENSE
+include requirements.txt
+include hdf5-reader
+include hdf5-reader.desktop
+include install-desktop.sh
+recursive-include hdf5_reader *.py
+global-exclude *.pyc
+global-exclude __pycache__
+global-exclude .git*

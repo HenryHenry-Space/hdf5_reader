@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=HDF5 Reader
+Comment=View and explore HDF5 files with a graphical interface
+Exec=/home/henry/Data/tools/hdf5_reading/hdf5-reader %f
+Icon=accessories-text-editor
+Terminal=false
+Categories=Science;Education;Development;
+MimeType=application/x-hdf;application/x-hdf5;
+Keywords=hdf5;h5;data;viewer;science;
+StartupNotify=true
+StartupWMClass=hdf5-reader

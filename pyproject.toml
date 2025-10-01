@@ -1,0 +1,83 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hdf5-reader"
+version = "1.0.0"
+authors = [
+    {name = "Henry", email = "your-email@example.com"},
+]
+description = "HDF5 Viewer with expandable tree and dataset preview"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.7"
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.7",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+keywords = ["hdf5", "viewer", "data science", "numpy", "h5py"]
+dependencies = [
+    "PyQt5>=5.12.0",
+    "h5py>=3.0.0",
+    "numpy>=1.19.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=6.0",
+    "black",
+    "flake8",
+    "build",
+    "twine",
+]
+
+[project.urls]
+"Homepage" = "https://github.com/your-username/hdf5-reader"
+"Bug Reports" = "https://github.com/your-username/hdf5-reader/issues"
+"Source" = "https://github.com/your-username/hdf5-reader"
+
+[project.scripts]
+hdf5-reader = "hdf5_reader:main"
+hdf5-viewer = "hdf5_reader:main"
+
+[project.gui-scripts]
+hdf5-reader-gui = "hdf5_reader:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["hdf5_reader*"]
+
+[tool.black]
+line-length = 88
+target-version = ['py37']
+include = '\.pyi?$'
+extend-exclude = '''
+/(
+  # directories
+  \.eggs
+  | \.git
+  | \.hg
+  | \.mypy_cache
+  | \.tox
+  | \.venv
+  | build
+  | dist
+)/
+'''
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = "test_*.py"
+python_functions = "test_*"
+addopts = "-v --tb=short"
